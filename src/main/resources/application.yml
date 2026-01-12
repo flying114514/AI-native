@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: ai-native
+  threads:
+    virtual:
+      enabled: true #?????????jdk21???
